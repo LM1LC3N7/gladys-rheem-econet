@@ -179,3 +179,5 @@ jamais dans les logs.
 
 Rheem, Ruud et EcoNet sont des marques de leurs propriétaires respectifs.
 Cette intégration est non officielle et sans lien avec Rheem.
+
+Rheem et son logo sont des marques de Rheem Manufacturing Company. Cette intégration est non officielle, sans lien avec Rheem Manufacturing Company ni approuvée par Rheem Manufacturing Company.

@@ -171,6 +171,7 @@ up to date at the end of every milestone.
   be replaced for this repository; the first patch release gives 0.1.1.
 - **Duplicates**: checked by the pipeline before the batch (forum thread
   10385, store, Gladys core, GitHub), not again in this session.
+- No logo (2026-12-09): website terms (rheem.com/legal, 'Corporate Identification and Trademarks') state that unauthorized use of the Marks, logos included, is prohibited and grant no license; no brand kit. Owner Rheem Manufacturing Company read in the footer. Existing sentence on Ruud and EcoNet kept.
 
 ## Next patch (review minmax-cvc-r1, minors)
 

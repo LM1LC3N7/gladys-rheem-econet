@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice: Rheem and its logo are trademarks of Rheem Manufacturing Company
+
 ## [0.1.5] - 2026-12-03
 
 ### Security

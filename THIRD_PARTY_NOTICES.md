@@ -54,3 +54,5 @@ SOFTWARE.
 Rheem, Ruud and EcoNet are trademarks of their respective owners. This project
 is not affiliated with, endorsed by or sponsored by Rheem Manufacturing
 Company.
+
+Rheem and its logo are trademarks of Rheem Manufacturing Company. This integration is unofficial and is not affiliated with, endorsed or sponsored by Rheem Manufacturing Company.

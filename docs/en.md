@@ -164,3 +164,5 @@ the token and the e-mail address never appear in the logs.
 
 Rheem, Ruud and EcoNet are trademarks of their respective owners. This
 integration is unofficial and not affiliated with Rheem.
+
+Rheem and its logo are trademarks of Rheem Manufacturing Company. This integration is unofficial and is not affiliated with, endorsed or sponsored by Rheem Manufacturing Company.
