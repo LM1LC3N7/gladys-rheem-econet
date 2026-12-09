@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-09
+
 ### Changed
 
 - Trademark notice: Rheem and its logo are trademarks of Rheem Manufacturing Company
@@ -99,7 +101,8 @@ the notes of the version's GitHub Release.
   login included (what EcoNet asks, 15 min at least).
 - Setpoints are refused when the account may not report °F.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-rheem-econet/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-rheem-econet/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/LM1LC3N7/gladys-rheem-econet/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LM1LC3N7/gladys-rheem-econet/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-rheem-econet/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-rheem-econet/compare/v0.1.2...v0.1.3
